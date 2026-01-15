@@ -36,15 +36,15 @@
                     <span class="link-text">Countries</span>
                 </a>
 
-                <a href="#" class="flex items-center px-4 py-3 pl-14 text-sm font-bold text-gray-500 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-2xl transition-all">
+                <a href="{{ route('regions.index') }}" class="flex items-center px-4 py-3 pl-14 text-sm font-bold text-gray-500 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-2xl transition-all">
                     <span class="link-text">Regions</span>
                 </a>
 
-                <a href="#" class="flex items-center px-4 py-3 pl-14 text-sm font-bold text-gray-500 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-2xl transition-all">
+                <a href="{{ route('cities.index') }}" class="flex items-center px-4 py-3 pl-14 text-sm font-bold text-gray-500 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-2xl transition-all">
                     <span class="link-text">Cities</span>
                 </a>
 
-                <a href="#" class="flex items-center px-4 py-3 pl-14 text-sm font-bold text-gray-500 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-2xl transition-all">
+                <a href="{{ route('townships.index') }}" class="flex items-center px-4 py-3 pl-14 text-sm font-bold text-gray-500 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-2xl transition-all">
                     <span class="link-text">Townships</span>
                 </a>
 

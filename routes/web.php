@@ -8,6 +8,7 @@ use App\Http\Controllers\GendersController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\RegionsController;
 use App\Http\Controllers\StatusesController;
+use App\Http\Controllers\TownshipsController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -49,6 +50,11 @@ Route::middleware('auth')->group(function () {
 
     Route::resource('/statuses',StatusesController::class);
     Route::delete('statusesbulkdeletes',[StatusesController::class,'bulkdeletes'])->name('statuses.bulkdeletes');
+
+    Route::resource('/townships',TownshipsController::class);
+    Route::delete('townshipsbulkdeletes',[TownshipsController::class,'bulkdeletes'])->name('townships.bulkdeletes');
+    Route::get('/townships/{id}/changeStatus',[TownshipsController::class,'changeStatus']);
+
 
 });
 
