@@ -5,6 +5,7 @@ use App\Http\Controllers\CountriesController;
 use App\Http\Controllers\DashboardsController;
 use App\Http\Controllers\DownloadsController;
 use App\Http\Controllers\GendersController;
+use App\Http\Controllers\leadsController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\RegionsController;
 use App\Http\Controllers\StatusesController;
@@ -36,6 +37,11 @@ Route::middleware('auth')->group(function () {
     Route::resource('/genders',GendersController::class);
     Route::delete('gendersbulkdeletes',[GendersController::class,'bulkdeletes'])->name('genders.bulkdeletes');
     Route::get('/genders/{id}/changeStatus',[GendersController::class,'changeStatus']);
+
+    Route::resource('/leads',leadsController::class);
+    Route::delete('leadsbulkdeletes',[leadsController::class,'bulkdeletes'])->name('leads.bulkdeletes');
+    Route::post('/leads/pipeline/{id}',[leadsController::class,'convertToStudent'])->name('leads.pipeline');
+
 
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::get('/profile/password', [ProfileController::class, 'editpassword'])->name('profile.password');

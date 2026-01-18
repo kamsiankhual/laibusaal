@@ -30,7 +30,7 @@ class CountriesController extends Controller
             $query->where('name','like','%'.$searchfilter.'%');
         }
 
-        $countries = $query->paginate(10);
+        $countries = $query->paginate(7);
         $statuses = Status::whereIn('id',[3,4])->latest()->get();
 
         return view('countries.index',compact('countries','statuses'));
